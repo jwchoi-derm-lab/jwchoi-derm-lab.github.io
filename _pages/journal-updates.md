@@ -26,7 +26,7 @@ author_profile: true
   Curated literature reviews and computational summaries from leading dermatology journals. Sourced automatically each month via the PubMed E-utilities API and summarized with the Gemini API, filtered for relevance to our lab's focus areas: <b>Skin Cancer & Surgery</b>, <b>Microbiome</b>, and <b>Hair & Nail Disorders</b>.
 </p>
 
-<div class="news-update-tag">🔄 Last auto-update covers: <b>October 2026</b> · Auto-refreshes on the 20th of each month</div>
+<div class="news-update-tag">🔄 Last auto-update covers: <b>November 2026</b> · Auto-refreshes on the 20th of each month</div>
 
 <div class="journal-nav-bar">
   <a href="#jaad" class="jlink jlink-jaad">JAAD</a>
@@ -43,7 +43,7 @@ author_profile: true
 
   <details class="monthly-issue-accordion">
     <summary class="issue-summary">
-      <span class="issue-date">October 2026</span>
+      <span class="issue-date">November 2026</span>
       <span class="issue-tag">Auto-Updated Review</span>
     </summary>
 
@@ -53,25 +53,25 @@ author_profile: true
         <div class="focus-group">
           <span class="focus-label label-epi">General Dermatology</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42986283/" target="_blank">Correction to "Hidden risks behind the cosmetic use of silica spicules for transdermal delivery" [Journal of the American Academy of Dermatology 2026 April;94(4):e285-e286]. (PMID: 42986283)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966508/" target="_blank">Mycoplasma pneumoniae infection in pediatric IgA vasculitis: a correlation study on clinical characteristics, disease activity, relapse/recurrence and renal involvement. (PMID: 42966508)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966507/" target="_blank">Artificial Intelligence and Human Editor Concordance in Dermatology Desk-Rejection Decisions: A Cross-Sectional Study. (PMID: 42966507)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43110375/" target="_blank">Correlating Dermoscopic Features of Facial Actinic Keratoses with LC-OCT. (PMID: 43110375)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43103537/" target="_blank">Liability risk associated with antifungals in dermatology. (PMID: 43103537)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43103536/" target="_blank">Squeeze Don't Scratch! Using Squishy Toys to Reduce Itching in Pediatric Patients with Atopic Dermatitis and Other Pruritic Conditions. (PMID: 43103536)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-cancer">Skin Cancer & Surgery</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966509/" target="_blank">Finger predominance in nail unit squamous cell carcinoma: an etiologic clue revisited. (PMID: 42966509)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966505/" target="_blank">Recognizing "red flags" for nail unit squamous cell carcinoma. (PMID: 42966505)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966504/" target="_blank">Long-acting local anesthetics in nail surgery: Current evidence and future directions. (PMID: 42966504)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43110374/" target="_blank">Divergent anatomic trends in sebaceous carcinoma incidence in the United States, 2000-2023: An analysis of Surveillance, Epidemiology, and End Results data. (PMID: 43110374)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43085466/" target="_blank">Identifying clinically meaningful predictors of quality of life in keratinocyte carcinoma. (PMID: 43085466)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43078316/" target="_blank">Clinicopathologic and dermoscopic features of thick cutaneous melanomas (Breslow >1.0 mm) as prognostic indicators of metastatic progression: A retrospective study of 290 cases. (PMID: 43078316)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-hair">Hair & Nail Disorders</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966501/" target="_blank">Teleonychology: A 5-year retrospective single-center experience. (PMID: 42966501)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42957001/" target="_blank">Oral and Topical Minoxidil Show Comparable Efficacy but Different Rates of Progression in Female Pattern Hair Loss: A Single-Center Retrospective Cohort Study. (PMID: 42957001)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42925991/" target="_blank">Ritlecitinib Monotherapy versus Baseline Combination with Systemic Corticosteroids for Alopecia Areata: A Multicenter Retrospective Study. (PMID: 42925991)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43098298/" target="_blank">Baseline anti-gliadin antibody positivity and 24-week response to ritlecitinib in moderate-to-severe alopecia areata: A retrospective cohort study. (PMID: 43098298)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43098297/" target="_blank">Durability and recapture after systemic Janus kinase inhibitor withdrawal or dose reduction in alopecia areata: A systematic review. (PMID: 43098297)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43064160/" target="_blank">Body weight and metabolic changes during baricitinib therapy in patients with alopecia areata. (PMID: 43064160)</a>.</li>
           </ul>
         </div>
       </div>
@@ -80,73 +80,75 @@ author_profile: true
 
       <div class="article-card non-original">
         <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Published Erratum / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42986283/" target="_blank">Correction to "Hidden risks behind the cosmetic use of silica spicules for transdermal delivery" [Journal of the American Academy of Dermatology 2026 April;94(4):e285-e286].</a>
-        </div>
-        <div class="art-meta"><b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.10.055 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42986283/" target="_blank">42986283</a></div>
-        <div class="no-abstract-note">📌 This entry is a Published Erratum and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Letter / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966509/" target="_blank">Finger predominance in nail unit squamous cell carcinoma: an etiologic clue revisited.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Zabawski EJ, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.07.150 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966509/" target="_blank">42966509</a></div>
-        <div class="no-abstract-note">📌 This entry is a Letter and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966508/" target="_blank">Mycoplasma pneumoniae infection in pediatric IgA vasculitis: a correlation study on clinical characteristics, disease activity, relapse/recurrence and renal involvement.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43110375/" target="_blank">Correlating Dermoscopic Features of Facial Actinic Keratoses with LC-OCT.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Zhang YF, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.10.088 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966508/" target="_blank">42966508</a></div>
+        <div class="art-meta"><b>Authors:</b> Ward Z, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.096 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43110375/" target="_blank">43110375</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966507/" target="_blank">Artificial Intelligence and Human Editor Concordance in Dermatology Desk-Rejection Decisions: A Cross-Sectional Study.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43110374/" target="_blank">Divergent anatomic trends in sebaceous carcinoma incidence in the United States, 2000-2023: An analysis of Surveillance, Epidemiology, and End Results data.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Armstrong GZ, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.10.094 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966507/" target="_blank">42966507</a></div>
+        <div class="art-meta"><b>Authors:</b> Dang LT, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.095 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43110374/" target="_blank">43110374</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43103537/" target="_blank">Liability risk associated with antifungals in dermatology.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Barnawi G, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.091 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43103537/" target="_blank">43103537</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43103536/" target="_blank">Squeeze Don't Scratch! Using Squishy Toys to Reduce Itching in Pediatric Patients with Atopic Dermatitis and Other Pruritic Conditions.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Khamis M, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.093 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43103536/" target="_blank">43103536</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Letter / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966506/" target="_blank">Ethical Implications of Cash-Only Practices in Dermatology.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43103535/" target="_blank">Balancing benefit and risk: Ethical considerations in treating drug reaction with eosinophilia and systemic symptoms.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Wu AX, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.10.092 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966506/" target="_blank">42966506</a></div>
+        <div class="art-meta"><b>Authors:</b> Jonnalagadda A, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.092 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43103535/" target="_blank">43103535</a></div>
         <div class="no-abstract-note">📌 This entry is a Letter and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card">
+        <div class="art-title">
+          <span class="art-type-badge type-original">Original Article</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43098298/" target="_blank">Baseline anti-gliadin antibody positivity and 24-week response to ritlecitinib in moderate-to-severe alopecia areata: A retrospective cohort study.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Xu M, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.086 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43098298/" target="_blank">43098298</a></div>
+        <div class="art-summary">
+<p>BACKGROUND: Pretreatment markers of response to ritlecitinib in alopecia areata (AA) remain limited. OBJECTIVE: To evaluate whether baseline anti-gliadin antibody (AGA) positivity is associated with week-24 response to ritlecitinib. METHODS: This retrospective cohort included 80 patients with moderate-to-severe AA treated with ritlecitinib 50 mg daily. Outcomes were a ≥75% improvement in Severity of Alopecia Tool (SALT) score relative to baseline (SALT75) and SALT ≤20 at week 24. Associations were assessed using logistic regression with adjustment for clinical factors. Baseline serum protein profiles were compared between AGA-positive and AGA-negative patients. RESULTS: Of the 80 patients,...</p>
+        </div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43098297/" target="_blank">Durability and recapture after systemic Janus kinase inhibitor withdrawal or dose reduction in alopecia areata: A systematic review.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Islam RK, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.11.085 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43098297/" target="_blank">43098297</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Letter / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966505/" target="_blank">Recognizing "red flags" for nail unit squamous cell carcinoma.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43085466/" target="_blank">Identifying clinically meaningful predictors of quality of life in keratinocyte carcinoma.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Ricardo JW, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.10.091 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966505/" target="_blank">42966505</a></div>
-        <div class="no-abstract-note">📌 This entry is a Letter and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Letter / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966504/" target="_blank">Long-acting local anesthetics in nail surgery: Current evidence and future directions.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Ricardo JW, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.08.140 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966504/" target="_blank">42966504</a></div>
-        <div class="no-abstract-note">📌 This entry is a Letter and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Letter / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966503/" target="_blank">Advocating Fairly for Off-Label Intravenous Immunoglobulin During Scarcity.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Islam RK, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Oct 2026</i>. doi: 10.1016/j.jaad.2026.10.089 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966503/" target="_blank">42966503</a></div>
+        <div class="art-meta"><b>Authors:</b> Yılmaz E, et al. | <b>Citation:</b> <i>Journal of the American Academy of Dermatology (JAAD); Nov 2026</i>. doi: 10.1016/j.jaad.2026.08.143 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43085466/" target="_blank">43085466</a></div>
         <div class="no-abstract-note">📌 This entry is a Letter and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
     </div>
@@ -158,7 +160,7 @@ author_profile: true
 
   <details class="monthly-issue-accordion">
     <summary class="issue-summary">
-      <span class="issue-date">October 2026</span>
+      <span class="issue-date">November 2026</span>
       <span class="issue-tag">Auto-Updated Review</span>
     </summary>
 
@@ -168,105 +170,103 @@ author_profile: true
         <div class="focus-group">
           <span class="focus-label label-epi">General Dermatology</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42949758/" target="_blank">Reaction Risk During Monthly Therapy for Hansen Disease. (PMID: 42949758)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42949740/" target="_blank">Errors in Table 1 and Supplement. (PMID: 42949740)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42949737/" target="_blank">Targeted and Immune-Based Therapies in Cutaneous T-Cell Lymphomas: A Systematic Review and Meta-Analysis. (PMID: 42949737)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43084323/" target="_blank">Patient and Care Partner Perspectives on Pain Management Gaps in Hidradenitis Suppurativa. (PMID: 43084323)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43084314/" target="_blank">Rapid Single-Cell Molecular Profiling and Tofacitinib Use in Steroid-Dependent DRESS Myocarditis. (PMID: 43084314)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43084310/" target="_blank">Adjunctive Doxycycline for Demodex Folliculitis in Immunocompromised Transplant Recipients. (PMID: 43084310)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-cancer">Skin Cancer & Surgery</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42905683/" target="_blank">Evaluating the Performance of Melanoma Risk Prediction Models. (PMID: 42905683)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42873519/" target="_blank">Cancer Risk in Patients With Overall and Site-Specific Lichen Planus. (PMID: 42873519)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42714879/" target="_blank">Diffuse Melanosis Cutis and Melanuria in Advanced Melanoma. (PMID: 42714879)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43050229/" target="_blank">Regarding the German Melanoma Screening Program and Mortality. (PMID: 43050229)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43050212/" target="_blank">Regarding the German Melanoma Screening Program Mortality-Reply. (PMID: 43050212)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43050197/" target="_blank">Low Disease Activity and Drug-Free Remission in Anti-MDA5 Dermatomyositis. (PMID: 43050197)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-hair">Hair & Nail Disorders</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42584887/" target="_blank">Upadacitinib for Severe Alopecia Areata in Adults and Adolescents: Two Phase 3 UP-AA Randomized Clinical Trials. (PMID: 42584887)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42684692/" target="_blank">Delphi Consensus Statement on Treatment of Severe Alopecia Areata in US Adults. (PMID: 42684692)</a>.</li>
           </ul>
         </div>
       </div>
 
       <h3 class="articles-header">📑 Selected Articles & Abstract Summaries</h3>
 
+      <div class="article-card">
+        <div class="art-title">
+          <span class="art-type-badge type-original">Original Article</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084323/" target="_blank">Patient and Care Partner Perspectives on Pain Management Gaps in Hidradenitis Suppurativa.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Orenstein LAV, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4829 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084323/" target="_blank">43084323</a></div>
+        <div class="art-summary">
+<p>IMPORTANCE: Although people with hidradenitis suppurativa (HS) rate pain as their most important symptom, little is known about their perspectives on HS pain management. Current guidelines emphasize the use of over-the-counter analgesics and do not distinguish between acute and chronic pain. OBJECTIVE: To understand the perspectives of people with HS and their care partners about HS pain, including gaps in management and preferences for care delivery. DESIGN, SETTING, AND PARTICIPANTS: In this qualitative study, semistructured 1-on-1 interviews were conducted between December 2023 and May 2025. A purposive sample of individuals 18 years or older with moderate to severe HS were recruited...</p>
+        </div>
+      </div>
+
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949758/" target="_blank">Reaction Risk During Monthly Therapy for Hansen Disease.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084314/" target="_blank">Rapid Single-Cell Molecular Profiling and Tofacitinib Use in Steroid-Dependent DRESS Myocarditis.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> H V, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4154 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949758/" target="_blank">42949758</a></div>
+        <div class="art-meta"><b>Authors:</b> Kersh AE, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4630 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084314/" target="_blank">43084314</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949740/" target="_blank">Errors in Table 1 and Supplement.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084310/" target="_blank">Adjunctive Doxycycline for Demodex Folliculitis in Immunocompromised Transplant Recipients.</a>
         </div>
-        <div class="art-meta"><b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4721 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949740/" target="_blank">42949740</a></div>
+        <div class="art-meta"><b>Authors:</b> LeWitt TM, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4582 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084310/" target="_blank">43084310</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084289/" target="_blank">Reticulated Rash With Tense Blisters on the Thigh.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Balado-Simó P, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4609 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084289/" target="_blank">43084289</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084285/" target="_blank">Cutaneous Spectrum of Yao Syndrome.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Niewold TB, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4949 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084285/" target="_blank">43084285</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card">
         <div class="art-title">
           <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949737/" target="_blank">Targeted and Immune-Based Therapies in Cutaneous T-Cell Lymphomas: A Systematic Review and Meta-Analysis.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084283/" target="_blank">Morphology, Histopathology, and Treatments in Cutaneous Spectrum of Yao Syndrome: A Systematic Review.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Bai JQA, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4263 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949737/" target="_blank">42949737</a></div>
+        <div class="art-meta"><b>Authors:</b> Lazarowitz R, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4954 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084283/" target="_blank">43084283</a></div>
         <div class="art-summary">
-<p>IMPORTANCE: Advanced cutaneous T-cell lymphomas (CTCLs), including mycosis fungoides (MF) and Sézary syndrome (SS), are associated with substantial morbidity and limited durable treatment options. Although several targeted and immune-based therapies have emerged, their comparative efficacy, durability, and safety have not been comprehensively synthesized. OBJECTIVE: To evaluate the efficacy and safety of targeted and immune-based monotherapies for CTCL and characterize subtype-specific outcomes in MF and SS. DATA SOURCES: MEDLINE, Embase, and CENTRAL databases were searched from inception to April 10, 2026. STUDY SELECTION: Studies reporting efficacy or safety outcomes in patients with CTCL...</p>
+<p>IMPORTANCE: Yao syndrome (YAOS) is an adult-onset autoinflammatory disorder driven by NOD2 variants in which cutaneous manifestations occur in approximately 86% to 100% of patients and are often the earliest disease feature. The dermatologic phenotype remains poorly defined, leading to frequent misdiagnosis as chronic urticaria, atopic dermatitis, or granulomatous dermatoses. OBJECTIVE: To characterize the cutaneous morphology, histopathology, and treatment response in genetically confirmed YAOS and to identify patterns supporting earlier dermatologic recognition. EVIDENCE REVIEW: PubMed, MEDLINE (Ovid), Embase, and Web of Science were searched from inception through November 26, 2025....</p>
         </div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949736/" target="_blank">Reaction Risk During Monthly Therapy for Hansen Disease-Reply.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43084264/" target="_blank">Interleukin-17 Inhibitors in Refractory Dissecting Cellulitis of the Scalp.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Warp PV, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4148 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949736/" target="_blank">42949736</a></div>
+        <div class="art-meta"><b>Authors:</b> Zheng J, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4616 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43084264/" target="_blank">43084264</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949724/" target="_blank">Geospatial Associations of Hidradenitis Suppurativa With Structurally Related Airborne Toxins.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43050229/" target="_blank">Regarding the German Melanoma Screening Program and Mortality.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> McCaffrey T, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4159 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949724/" target="_blank">42949724</a></div>
+        <div class="art-meta"><b>Authors:</b> Geller AC, et al. | <b>Citation:</b> <i>JAMA Dermatology; Nov 2026</i>. doi: 10.1001/jamadermatol.2026.4762 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43050229/" target="_blank">43050229</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949722/" target="_blank">An Unusually Shaped Mass Over the Proximal Nail Fold.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Raghavan A, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4222 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949722/" target="_blank">42949722</a></div>
-        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card">
-        <div class="art-title">
-          <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949718/" target="_blank">Estrogen Use and Porphyria Cutanea Tarda.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Erichsen PA, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4329 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949718/" target="_blank">42949718</a></div>
-        <div class="art-summary">
-<p>IMPORTANCE: Estrogen-containing therapy is considered a risk factor for porphyria cutanea tarda (PCT), but the evidence is limited to clinical series and case reports. OBJECTIVE: To investigate whether estrogen-containing therapy is associated with incident PCT, overall and according to estrogen-containing therapy type and route of administration. DESIGN, SETTING, AND PARTICIPANTS: In this matched case-control study using data from Danish nationwide registries conducted from January 1, 1995, through November 1, 2024, female individuals with a first-time hospital diagnosis of PCT were matched 1:100 with population control patients on age, sex, and index date. EXPOSURE: At least 1 redeemed...</p>
-        </div>
-      </div>
-
-      <div class="article-card">
-        <div class="art-title">
-          <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42949703/" target="_blank">Site-Specific Treatment and Remission Patterns in Multisite Mucous Membrane Pemphigoid.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> McAleer L, et al. | <b>Citation:</b> <i>JAMA Dermatology; Oct 2026</i>. doi: 10.1001/jamadermatol.2026.4256 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42949703/" target="_blank">42949703</a></div>
-        <div class="art-summary">
-<p>IMPORTANCE: Mucous membrane pemphigoid (MMP) is a chronic autoimmune blistering disease associated with progressive mucosal scarring and substantial morbidity. Prior studies have often reported remission rates in cohorts combining localized and multisite disease, with limited data on simultaneous remission across all involved sites in patients with multisite disease. OBJECTIVE: To evaluate multisite complete remission (mCR) and site-specific treatment response patterns in patients with multisite MMP. DESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study took place at a single tertiary dermatology and ophthalmology referral center at the University of Texas Southwestern Medical...</p>
-        </div>
       </div>
     </div>
   </details>
@@ -277,7 +277,7 @@ author_profile: true
 
   <details class="monthly-issue-accordion">
     <summary class="issue-summary">
-      <span class="issue-date">October 2026</span>
+      <span class="issue-date">November 2026</span>
       <span class="issue-tag">Auto-Updated Review</span>
     </summary>
 
@@ -287,31 +287,31 @@ author_profile: true
         <div class="focus-group">
           <span class="focus-label label-epi">General Dermatology</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42963995/" target="_blank">Mapping psoriasis comorbidities: insights from a longitudinal phenome-wide study. (PMID: 42963995)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42958733/" target="_blank">Phenome-wide Longitudinal Association Study of Hospital-recorded Comorbidity in Psoriasis. (PMID: 42958733)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42952132/" target="_blank">Understanding the Experiences and Needs of Parents With Children With Epidermolysis Bullosa. A Qualitative Study to Inform the Development of a Self-help Toolkit. (PMID: 42952132)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43122354/" target="_blank">Life expectancy and risk of death among patients with neurofibromatosis type 1: a cohort study from 1980 to 2025. (PMID: 43122354)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43085416/" target="_blank">Real-world effectiveness of artificial-intelligence-assisted lesion triage on cancer waiting times. (PMID: 43085416)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43085415/" target="_blank">Retraction and replacement of: "Real-world effectiveness of artificial-intelligence-assisted lesion triage on cancer waiting time". (PMID: 43085415)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-cancer">Skin Cancer & Surgery</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42934182/" target="_blank">Molecular landscape of hidradenoma and hidradenocarcinoma: associations with morphology and biology. (PMID: 42934182)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42872364/" target="_blank">Comment on 'Health-related quality of life in patients with basal cell naevus syndrome and high-frequency basal cell carcinoma: a questionnaire study': reply from authors. (PMID: 42872364)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42870432/" target="_blank">Comment on 'Health-related Quality of Life in Patients With Basal Cell Naevus Syndrome and High-frequency Basal Cell Carcinoma: a Questionnaire Study'. (PMID: 42870432)</a>.</li>
-          </ul>
-        </div>
-        <div class="focus-group">
-          <span class="focus-label label-microbiome">Microbiome & Cutaneous Biology</span>
-          <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42876023/" target="_blank">Skin Microbiome Metabolism in Cutaneous Microenvironments: Implications for Skin Health and Disease. (PMID: 42876023)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42870427/" target="_blank">Distinct Gut Microbiota Signatures are Associated With Progression of Atherosclerosis in Patients With Psoriasis: Results From the EDSAP Study. (PMID: 42870427)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42862888/" target="_blank">An ADAR1 variant as a candidate modifier of cutaneous disease severity in familial psoriasis. (PMID: 42862888)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43111327/" target="_blank">Correction to: MicroRNA-200b-mediated reversion of a spectrum of epithelial-to-mesenchymal transition states in recessive dystrophic epidermolysis bullosa squamous cell carcinomas. (PMID: 43111327)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43053681/" target="_blank">Deprivation Still Costs Lives: Socioeconomic Inequalities in Melanoma Care and Outcomes in England. (PMID: 43053681)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43021568/" target="_blank">Suspected skin cancer referral rates after implementation of a pre-referral artificial intelligence-supported pathway: a synthetic control analysis. (PMID: 43021568)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-hair">Hair & Nail Disorders</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42817581/" target="_blank">K17 hi Hair Follicle Cells Orchestrate Psoriatic Inflammation Through S100A1-Dependent Signaling. (PMID: 42817581)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43006142/" target="_blank">Alopecia areata-associated white hair growth can occur independent of follicular cycling. (PMID: 43006142)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42910426/" target="_blank">British Association of Dermatologists guideline for managing fungal nail infection (onychomycosis) 2026. (PMID: 42910426)</a>.</li>
+          </ul>
+        </div>
+        <div class="focus-group">
+          <span class="focus-label label-microbiome">Microbiome & Cutaneous Biology</span>
+          <ul class="focus-list">
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42717822/" target="_blank">Less inflammation, greater photoprotection? Rethinking the role of the skin microbiome after ultraviolet radiation exposure. (PMID: 42717822)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42699980/" target="_blank">Distinct genotype-phenotype patterns in nonsyndromic hereditary hypotrichosis: a multicentre Chinese cohort. (PMID: 42699980)</a>.</li>
           </ul>
         </div>
       </div>
@@ -321,76 +321,74 @@ author_profile: true
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42963995/" target="_blank">Mapping psoriasis comorbidities: insights from a longitudinal phenome-wide study.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43122354/" target="_blank">Life expectancy and risk of death among patients with neurofibromatosis type 1: a cohort study from 1980 to 2025.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Alabas OA, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag480 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42963995/" target="_blank">42963995</a></div>
+        <div class="art-meta"><b>Authors:</b> Bettuzzi T, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag497 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43122354/" target="_blank">43122354</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Published Erratum / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43111327/" target="_blank">Correction to: MicroRNA-200b-mediated reversion of a spectrum of epithelial-to-mesenchymal transition states in recessive dystrophic epidermolysis bullosa squamous cell carcinomas.</a>
+        </div>
+        <div class="art-meta"><b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag499 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43111327/" target="_blank">43111327</a></div>
+        <div class="no-abstract-note">📌 This entry is a Published Erratum and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43085416/" target="_blank">Real-world effectiveness of artificial-intelligence-assisted lesion triage on cancer waiting times.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Carson L, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag483 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43085416/" target="_blank">43085416</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43085415/" target="_blank">Retraction and replacement of: "Real-world effectiveness of artificial-intelligence-assisted lesion triage on cancer waiting time".</a>
+        </div>
+        <div class="art-meta"><b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag482 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43085415/" target="_blank">43085415</a></div>
+        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43075770/" target="_blank">Tripe palms.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Sushama S, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag508 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43075770/" target="_blank">43075770</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card">
         <div class="art-title">
           <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42958733/" target="_blank">Phenome-wide Longitudinal Association Study of Hospital-recorded Comorbidity in Psoriasis.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43070126/" target="_blank">NLRP7 promoter methylation affects epidermolysis bullosa simplex severity.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Leonard G, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag450 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42958733/" target="_blank">42958733</a></div>
+        <div class="art-meta"><b>Authors:</b> Khair LG, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag503 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43070126/" target="_blank">43070126</a></div>
         <div class="art-summary">
-<p>BACKGROUND: International guidelines recommend screening individuals with psoriasis, a common chronic inflammatory skin condition, for a range of conditions across the spectrum of human disease. Despite this, gaps may remain within our knowledge of the full breadth of comorbidity in psoriasis. OBJECTIVES: To perform a phenome-wide longitudinal association study of psoriasis and its comorbidities. METHOD: We conducted cohort studies (matched for age, sex and general practice) for each block (group of related conditions) of outcomes within the International Classification of Diseases - Clinical Modification (10th ed.) using Clinical Practice Research Datalink Aurum primary care data linked to...</p>
-        </div>
-      </div>
-
-      <div class="article-card">
-        <div class="art-title">
-          <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42952132/" target="_blank">Understanding the Experiences and Needs of Parents With Children With Epidermolysis Bullosa. A Qualitative Study to Inform the Development of a Self-help Toolkit.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Hughes O, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag477 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42952132/" target="_blank">42952132</a></div>
-        <div class="art-summary">
-<p>BACKGROUND: Epidermolysis Bullosa (EB) is a rare genetic condition characterised by skin fragility and blistering. There is no cure for EB and management includes wound care, dressing changes, and medications for pain relief and chronic itch. Parents of children with EB have a significant additional caregiving role, including provision of physical care, and this alongside other aspects of the condition can put parents at risk of psychological stress and distress. OBJECTIVES: The primary aim of this study was to understand the support needs of parent caregivers of children with EB. A secondary aim was to consider how these needs might be addressed with the development of a self-help toolkit....</p>
+<p>BACKGROUND: Epigenetic mechanisms have recently emerged as potential modifiers of clinical variability in inherited skin diseases. OBJECTIVES: Here we aimed to explore epigenetic modulation of NLRP7 expression as a potential mechanism modulating disease severity in KRT14-associated EBS. METHODS: We used reduced-representation bisulfite sequencing (RRBS) to identify differentially methylated genomic regions. We experimentally manipulated methylation using DNMT1/3 in combination with S-adenosyl-methionine and employed the hypomethylating agent 5-aza-2'-deoxycytidine (5-Aza). The functional consequences of these manipulations were assessed through luciferase promoter activity assays, RT-qPCR,...</p>
         </div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42947634/" target="_blank">Reply to 'Summer initiation of ruxolitinib in vitiligo: natural phototherapy confounds the seasonal signal'.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43065306/" target="_blank">Prediction of Thrombosis Risk in Atopic Dermatitis Patients Treated with JAK Inhibitors: Development of the Thrombo-JAK score.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Alberti-Violetti S, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag471 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42947634/" target="_blank">42947634</a></div>
+        <div class="art-meta"><b>Authors:</b> Bar D, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag489 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43065306/" target="_blank">43065306</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42934996/" target="_blank">Serum Proteomic Profiling by Olink Reveal Identifies Stage-Dependent and Progression-Associated Biomarkers in Mycosis Fungoides.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43061826/" target="_blank">Cutaneous toxicities associated with amivantamab: experience from a large tertiary specialist institution.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Choi ME, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag478 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42934996/" target="_blank">42934996</a></div>
-        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42934182/" target="_blank">Molecular landscape of hidradenoma and hidradenocarcinoma: associations with morphology and biology.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Ferreira I, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag474 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42934182/" target="_blank">42934182</a></div>
-        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42929156/" target="_blank">The Science of Skin Ageing Comes of Age: Molecular Insights, Precision Targets and Emerging Therapeutics.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> McGrath JA | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag467 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42929156/" target="_blank">42929156</a></div>
-        <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
-      </div>
-
-      <div class="article-card non-original">
-        <div class="art-title">
-          <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42924490/" target="_blank">Treatment Lapses Impact Early-Stage Mycosis Fungoides Outcomes: A 14-Year Retrospective Cohort Study.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Warp PV, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Oct 2026</i>. doi: 10.1093/bjd/ljag475 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42924490/" target="_blank">42924490</a></div>
+        <div class="art-meta"><b>Authors:</b> Ho BWY, et al. | <b>Citation:</b> <i>British Journal of Dermatology (BJD); Nov 2026</i>. doi: 10.1093/bjd/ljag504 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43061826/" target="_blank">43061826</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
     </div>
@@ -402,7 +400,7 @@ author_profile: true
 
   <details class="monthly-issue-accordion">
     <summary class="issue-summary">
-      <span class="issue-date">October 2026</span>
+      <span class="issue-date">November 2026</span>
       <span class="issue-tag">Auto-Updated Review</span>
     </summary>
 
@@ -412,33 +410,33 @@ author_profile: true
         <div class="focus-group">
           <span class="focus-label label-epi">General Dermatology</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42966619/" target="_blank">Phototherapy for Psoriasis in Contemporary, Biologic-Focused Practice. (PMID: 42966619)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42962881/" target="_blank">Targeting the Immunometabolic Checkpoint IL4I1 Suppresses the Progression of Pathological Scars. (PMID: 42962881)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42962880/" target="_blank">An anatomical framework for cutaneous sympathetic organization in mice reveals overlapping ganglionic territories and long-range stellate projections. (PMID: 42962880)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43112965/" target="_blank">Clinical and Molecular Effects of TYK2/JAK1 Inhibition in Dermatomyositis. (PMID: 43112965)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43109669/" target="_blank">Lipid fidelity matters: Toward fit-for-purpose validation of reconstructed skin models. (PMID: 43109669)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43106220/" target="_blank">Toward label-free 2-photon excited fluorescence microscopy for studying cellular immune responses in human skin. (PMID: 43106220)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-cancer">Skin Cancer & Surgery</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42962879/" target="_blank">C3a/C3aR1 axis promotes invasion of cutaneous squamous cell carcinoma and is associated with metastasis and poor prognosis. (PMID: 42962879)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42854951/" target="_blank">Functional roles of Wnt/β-catenin pathway components in pre-basal cell carcinoma-like cell proliferation and survival. (PMID: 42854951)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42822662/" target="_blank">Toll-like receptor 4 epidermal genetic deletion protects against acute and tumorigenic UV exposure in SKH-1 mouse skin. (PMID: 42822662)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43106221/" target="_blank">Corrigendum to 'The Melanoma Toolkit for Early Detection Improves Accuracy but Fails to Improve the Number Needed to Biopsy' Journal of Investigative Dermatology, Volume 146, Issue 1, January 2026, Pages 277-279. (PMID: 43106221)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43083512/" target="_blank">Modeling skin cancer in vitro: From 2-dimensional monolayers to sophisticated 3-dimensional organotypic models. (PMID: 43083512)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43072592/" target="_blank">Patient- and tumor-specific determinants of recurrence risk in primary cutaneous melanoma. (PMID: 43072592)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-microbiome">Microbiome & Cutaneous Biology</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42918489/" target="_blank">Cohousing alters gut microbiota and disease severity in experimental pemphigoid disease. (PMID: 42918489)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42880441/" target="_blank">Endothelial aryl hydrocarbon receptor-APLNR signaling preserves vascular glycocalyx integrity and limits neutrophil-driven skin injury during local methicillin-resistant Staphylococcus aureus infection. (PMID: 42880441)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42242497/" target="_blank">Expansion of pathogens and restoration of human skin microbiome in CD4 T-cell lymphopenia. (PMID: 42242497)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43103623/" target="_blank">CD39 Functionally Interacts with JAK/STAT3 Signaling and Associates with Ruxolitinib Sensitivity in Sézary Syndrome. (PMID: 43103623)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43072591/" target="_blank">Cutaneous SCFAs are reduced in infantile atopic dermatitis and the SCFA-sensing receptor GPR43 modulates skin barrier integrity and inflammation. (PMID: 43072591)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43057673/" target="_blank">Epidermal MrgprD-expressing neurons maintain skin metabolism against Candida auris colonization. (PMID: 43057673)</a>.</li>
           </ul>
         </div>
         <div class="focus-group">
           <span class="focus-label label-hair">Hair & Nail Disorders</span>
           <ul class="focus-list">
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42869216/" target="_blank">IL-31 targets the hair follicle bulge across species and delays plucking-induced anagen in mice. (PMID: 42869216)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42831846/" target="_blank">Targeting the γc pathway in alopecia areata: What does it add in the era of JAK inhibitors? (PMID: 42831846)</a>.</li>
-            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42190866/" target="_blank">Hirsutism beyond PCOS: Genome-wide evidence for genetic factors. (PMID: 42190866)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43096966/" target="_blank">Corrigendum to "miR-574-3p and miR-125a-5p in Adipose Derived Mesenchymal Stem Cell Exosomes Synergistically Target TGF-β1/SMAD2 Signaling Pathway for the Treatment of Androgenic Alopecia" Journal of Investigative Dermatology, Volume 145, Issue 11, November 2025, Pages 2719-2735.e3. (PMID: 43096966)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/43008966/" target="_blank">Janus Kinase Inhibitors for Severe Alopecia Areata: A Systematic Literature Review and Network Meta-Analysis. (PMID: 43008966)</a>.</li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/42988254/" target="_blank">Conditional ablation of Pabpn1 in Lgr5 (PMID: 42988254)</a>.</li>
           </ul>
         </div>
       </div>
@@ -448,87 +446,81 @@ author_profile: true
       <div class="article-card">
         <div class="art-title">
           <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42966619/" target="_blank">Phototherapy for Psoriasis in Contemporary, Biologic-Focused Practice.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43112965/" target="_blank">Clinical and Molecular Effects of TYK2/JAK1 Inhibition in Dermatomyositis.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Fadel S, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.023 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42966619/" target="_blank">42966619</a></div>
+        <div class="art-meta"><b>Authors:</b> Ar M, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.10.047 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43112965/" target="_blank">43112965</a></div>
         <div class="art-summary">
-<p>Phototherapy has been a cornerstone of psoriasis management since before the biologic era, and despite being eclipsed by systemic agents, it retains meaningful clinical utility. Narrowband ultraviolet B (NB-UVB) achieves clinically significant clearance rates, has been associated with greater improvement in overall health-related quality of life compared to adalimumab, and is effective across all skin tones. NB-UVB is associated with spatially distinct transcriptomic changes within plaques and downregulation of HLA-C-mediated antigen presentation on melanocytes. Home-based phototherapy, assessed in the LITE trial, performs non-inferiorly to office-based UV and is an accessible alternative....</p>
+<p>Dermatomyositis is driven by overactivation of type I and II interferons and other proinflammatory cytokines that signal via the JAK-STAT pathway. We conducted a 12-week, open-label study of brepocitinib, an oral TYK2/JAK1 inhibitor, in five adults with severe cutaneous dermatomyositis. Treatment was associated with rapid, clinically meaningful improvement in cutaneous disease activity. Single-cell and spatial transcriptomic profiling of lesional skin showed marked suppression of interferon-responsive pathways and inflammatory cell states by week 4. Together with findings from a Phase 3 randomized trial in DM patients with skin and muscle involvement (VALOR, NCT05437263), these data support...</p>
         </div>
       </div>
 
       <div class="article-card">
         <div class="art-title">
           <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42962881/" target="_blank">Targeting the Immunometabolic Checkpoint IL4I1 Suppresses the Progression of Pathological Scars.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43109669/" target="_blank">Lipid fidelity matters: Toward fit-for-purpose validation of reconstructed skin models.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Bao Q, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.021 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42962881/" target="_blank">42962881</a></div>
+        <div class="art-meta"><b>Authors:</b> Bottillo G, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.10.013 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43109669/" target="_blank">43109669</a></div>
         <div class="art-summary">
-<p>Keloids are refractory fibroproliferative disorders driven by dysregulated fibrosis and chronic inflammation. Current research has largely focused on the TGF-β signaling pathway and fibroblasts-the classical drivers of keloid formation-yet clinical outcomes remain unsatisfactory. To address this, we shifted our research focus to the immunometabolic axis, with particular emphasis on the regulatory role of IL4I1 (an amino acid oxidase) as an immunometabolic checkpoint. Our results demonstrated that IL4I1 was significantly upregulated in keloid tissues, accompanied by activation of its mediated tryptophan-kynurenine metabolic pathway and increased downstream lipid peroxidation products. In...</p>
+<p>Human epidermal equivalents (HEEs) and human skin equivalents (HSEs) have become indispensable models in dermatological, toxicological, and pharmaceutical research. Their validation still commonly emphasizes morphology and differentiation, despite growing evidence that lipid composition and organization are critical determinants of barrier function and other skin-specific processes. We propose that lipid fidelity in HEEs and HSEs should be evaluated through a fit-for-purpose framework, in which the required validation reflects the biological question and the claims made for each model. We summarize current achievements and limitations and then outline practical priorities for improving and...</p>
         </div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Published Erratum / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43106221/" target="_blank">Corrigendum to 'The Melanoma Toolkit for Early Detection Improves Accuracy but Fails to Improve the Number Needed to Biopsy' Journal of Investigative Dermatology, Volume 146, Issue 1, January 2026, Pages 277-279.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Ng J, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.04.001 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43106221/" target="_blank">43106221</a></div>
+        <div class="no-abstract-note">📌 This entry is a Published Erratum and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card">
         <div class="art-title">
           <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42962880/" target="_blank">An anatomical framework for cutaneous sympathetic organization in mice reveals overlapping ganglionic territories and long-range stellate projections.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43106220/" target="_blank">Toward label-free 2-photon excited fluorescence microscopy for studying cellular immune responses in human skin.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Tilley L, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.022 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42962880/" target="_blank">42962880</a></div>
+        <div class="art-meta"><b>Authors:</b> Balu M, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.09.861 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43106220/" target="_blank">43106220</a></div>
         <div class="art-summary">
-<p>The sympathetic nervous system regulates skin homeostasis by controlling thermoregulation, piloerection, vascular tone, epithelial stem cell activity, and immune surveillance. Although sympathetic nerves remodel during aging and inflammatory skin disease, the anatomical organization of cutaneous sympathetic circuits remains poorly defined. Here, we established a skin-specific retrograde viral tracing approach to define the anatomical organization of cutaneous sympathetic innervation. Dual-color retrograde tracing revealed that cutaneous sympathetic innervation is strictly ipsilateral and organized into broad, overlapping territories rather than discrete segmental domains. Anterior dorsal...</p>
-        </div>
-      </div>
-
-      <div class="article-card">
-        <div class="art-title">
-          <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42962879/" target="_blank">C3a/C3aR1 axis promotes invasion of cutaneous squamous cell carcinoma and is associated with metastasis and poor prognosis.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Heiskanen L, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.019 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42962879/" target="_blank">42962879</a></div>
-        <div class="art-summary">
-<p>Cutaneous squamous cell carcinoma (CSCC) is the most common metastatic skin cancer, with poor prognosis of metastatic disease. We investigated the role of the complement axis C3a/C3aR1 in CSCC progression. C3aR1 mRNA levels were elevated in CSCC tumors in vivo compared with normal skin. Single-cell RNA sequencing revealed C3aR1 expression in macrophages within CSCCs. In 3D spheroid co-cultures of CSCC cells, fibroblasts, and macrophages, RNA sequencing showed increased C3aR1 mRNA expression in the presence of M2-like macrophages. Immunofluorescence staining localized C3aR1-expressing cells predominantly at the peripheral region of spheroids. Recombinant C3a enhanced CSCC cell invasion,...</p>
-        </div>
-      </div>
-
-      <div class="article-card">
-        <div class="art-title">
-          <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42957084/" target="_blank">RIPK4 regulates keratinocyte differentiation via an IKKα-IRF6 signaling axis.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Štepic B, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.018 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42957084/" target="_blank">42957084</a></div>
-        <div class="art-summary">
-<p>RIPK4, IKKα and IRF6 are important regulators of epidermal development and homeostasis. The phenotypes of mice or men carrying inactivating variants show similar and overlapping defects in epidermal development, however, whether they act in a linear or parallel signaling pathway remains poorly understood. We show that in cultured normal human primary keratinocytes RIPK4 as well as IKKα and IRF6 control the expression of a genetic program responsible for formation of the cornified envelope, tight junctions and the lipid barrier. Both IKKα and RIPK4 can lead to IRF6 phosphorylation and activate IRF6 reporter activity in a kinase-dependent manner and RIPK4-induced IRF6 reporter activation is...</p>
-        </div>
-      </div>
-
-      <div class="article-card">
-        <div class="art-title">
-          <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42951126/" target="_blank">Isotretinoin Alleviates Rosacea-like Inflammation by Partially Involving TET2 Upregulation and JAK2/STAT3 Suppression.</a>
-        </div>
-        <div class="art-meta"><b>Authors:</b> Zhang X, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.016 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42951126/" target="_blank">42951126</a></div>
-        <div class="art-summary">
-<p>Epigenetic dysregulation is implicated in inflammatory skin diseases such as rosacea, but its specific mechanisms in epidermal innate immunity remain unclear. Isotretinoin is an effective therapy for rosacea, yet its epigenetic mechanism of action is incompletely understood. This study analyzed human rosacea transcriptomic data, established an epidermis-specific Tet2 knockout (TET2eKO) mouse model, and knocked down TET2 in keratinocytes. TET2 and its catalytic product 5hmC were significantly downregulated in human rosacea lesions and in an LL-37-induced rosacea-like mouse model. TET2eKO mice exhibited exacerbated LL-37-induced erythema, telangiectasia, dermal thickening, and immune cell...</p>
+<p>The skin is a uniquely accessible organ for studying immunity, containing diverse innate and adaptive cells that respond to injury, infection, and autoimmune triggers. Understanding these responses in their native environment requires imaging methods that capture immune activity in situ longitudinally-capabilities that serial tissue biopsies cannot provide. Two-photon excited fluorescence (TPEF) microscopy has enabled real-time visualization of immune cell behavior in living tissues, revealing how cells migrate, interact, and become activated during health and disease. Whereas early intravital studies relied on fluorescent reporters in mouse models, recent advances show that many immune...</p>
         </div>
       </div>
 
       <div class="article-card non-original">
         <div class="art-title">
           <span class="art-type-badge type-nonoriginal">Journal Article / No Abstract</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42931730/" target="_blank">Advancing global dermato-epidemiology: A roadmap for action through the Global Dermato-Epidemiology Forum (GDEF).</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43106219/" target="_blank">The clock in the skin: An epithelial rhythm that gates systemic alarmin release.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Keddie SH, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.08.023 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42931730/" target="_blank">42931730</a></div>
+        <div class="art-meta"><b>Authors:</b> Smith PK | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Jan 2027; 147(1):5-7</i>. doi: 10.1016/j.jid.2026.09.860 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43106219/" target="_blank">43106219</a></div>
         <div class="no-abstract-note">📌 This entry is a Journal Article and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
 
       <div class="article-card">
         <div class="art-title">
           <span class="art-type-badge type-original">Original Article</span>
-          <a href="https://pubmed.ncbi.nlm.nih.gov/42918489/" target="_blank">Cohousing alters gut microbiota and disease severity in experimental pemphigoid disease.</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43103623/" target="_blank">CD39 Functionally Interacts with JAK/STAT3 Signaling and Associates with Ruxolitinib Sensitivity in Sézary Syndrome.</a>
         </div>
-        <div class="art-meta"><b>Authors:</b> Liu X, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Oct 2026</i>. doi: 10.1016/j.jid.2026.10.011 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/42918489/" target="_blank">42918489</a></div>
+        <div class="art-meta"><b>Authors:</b> Lin L, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.11.723 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43103623/" target="_blank">43103623</a></div>
         <div class="art-summary">
-<p>Pemphigoid diseases are autoimmune blistering disorders in which alterations of the skin and gut microbiota have been reported, yet how microbial variation relates to disease severity remains unclear. Using a bullous pemphigoid-like mouse model, we compared genetically identical C57BL/6J mice from 2 breeding facilities that differed in their baseline microbiota. Mice from Charles River developed markedly milder disease than in-house-bred animals. Cohousing partially homogenized their gut microbiota, shifting in-house mice asymmetrically toward the Charles River community, coinciding with reduced disease severity in cohoused in-house mice. The skin microbiota showed more modest and less...</p>
+<p>Sézary syndrome (SS) is an aggressive cutaneous T-cell lymphoma characterized by constitutive JAK/STAT3 activation and aberrant expression of the ectonucleotidase CD39/ENTPD1. CD39 contributes to the immunosuppressive phenotype of malignant T cells, however, the relationship between CD39 and STAT3 signaling remains poorly understood. Here, we investigated the functional interplay between CD39 and the JAK/STAT3 signaling in SS and explore its potential as a biomarker of response to JAK1/2 inhibitor ruxolitinib. We demonstrate that STAT3 directly binds to the ENTPD1 promoter, supporting transcriptional regulation of CD39. Moreover, genetic and pharmacological inhibition of CD39 reduced STAT3...</p>
         </div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Published Erratum / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43096967/" target="_blank">Corrigendum to 'Fetal Fibroblast Heterogeneity Defines Dermal Architecture during Human Embryonic Skin Development' Journal of Investigative Dermatology, Volume 145, Issue 5, May 2025, Pages 1081-1091.e7.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Morioka N, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.04.004 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43096967/" target="_blank">43096967</a></div>
+        <div class="no-abstract-note">📌 This entry is a Published Erratum and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
+      </div>
+
+      <div class="article-card non-original">
+        <div class="art-title">
+          <span class="art-type-badge type-nonoriginal">Published Erratum / No Abstract</span>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43096966/" target="_blank">Corrigendum to "miR-574-3p and miR-125a-5p in Adipose Derived Mesenchymal Stem Cell Exosomes Synergistically Target TGF-β1/SMAD2 Signaling Pathway for the Treatment of Androgenic Alopecia" Journal of Investigative Dermatology, Volume 145, Issue 11, November 2025, Pages 2719-2735.e3.</a>
+        </div>
+        <div class="art-meta"><b>Authors:</b> Ma C, et al. | <b>Citation:</b> <i>Journal of Investigative Dermatology (JID); Nov 2026</i>. doi: 10.1016/j.jid.2026.03.001 | <b>PMID:</b> <a href="https://pubmed.ncbi.nlm.nih.gov/43096966/" target="_blank">43096966</a></div>
+        <div class="no-abstract-note">📌 This entry is a Published Erratum and does not include a structured abstract on PubMed. <b>Please refer to the original article (PMID link) for full details.</b></div>
       </div>
     </div>
   </details>
